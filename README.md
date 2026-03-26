@@ -1,1 +1,1 @@
-# ai_hackatun-kz-
+# AI Hackathon KZ
